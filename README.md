@@ -1,6 +1,13 @@
-Cyber AI Agent Lab
-Created an AI agent that sends an hping3 flood to another VM and analyzes the logs. 
-Version 1.0 · Last updated 2026-12-02 · Audience: Contributors and users on GitHub
-1.0 Overview
-Describe what the project is, the problem it solves, and who it is for. Keep it to a few sentences so visitors to the repository understand it quickly.
-This project demonstrates how to create AI agents with LangChain to perform hping attacks using a created tool and how they can also protect systems by evaluating threat findings and creating new rules. 
+# Cyber AI Agents Lab
+
+I created Joelle's Agent with a custom tool designed to execute an ICMP ping test using hping3 against another VM running exclusively on Gemini CLI.
+
+This lab demonstrates how to build an AI agent from scratch and equip it with custom tools that can execute controlled network testing activities. On the other side, Gemini CLI demonstrates how existing AI agent capabilities and tools can be leveraged to perform built-in monitoring tasks in the background, analyze network activity, and automatically generate reports based on the collected data.
+
+Together, the two environments showcase how AI agents can be developed and integrated into network testing, monitoring, analysis, and reporting workflows. 
+
+
+
+Resources:
+"Tech With Tim- Build  an Agent from Scratch in Python-Tutorial for Beginners" https://www.youtube.com/watch?v=bTMPwUgLZf0&list=LL&index=3
+LangChain, ChatGPT, Gemini

@@ -30,7 +30,7 @@ def kali_hping_test(target_ip: str):
         "hping3",
         "-1",
         "-V",
-        str("192.168.236.143")
+        str("target_ip_address_here")
     ]
 
     # Build terminal command
